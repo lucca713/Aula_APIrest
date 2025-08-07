@@ -1,7 +1,7 @@
-function sum(a: number, b: number): number {
-  return a + b;
-}
+import express from "express";
 
-const resultado: number = sum(2, 3);
+const app = express();
 
-console.log(resultado);
+const PORT = 3333;
+
+app.listen(PORT, () => console.log("server rodando") );
